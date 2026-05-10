@@ -1,0 +1,5 @@
+node_modules/
+output/
+.server.pid
+.DS_Store
+Thumbs.db

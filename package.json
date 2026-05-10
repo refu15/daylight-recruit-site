@@ -1,0 +1,11 @@
+{
+  "name": "daylight-recruit-site",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node scripts/validate-site.mjs && node --check script.js"
+  },
+  "devDependencies": {
+    "playwright": "^1.59.1"
+  }
+}
